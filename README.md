@@ -19,7 +19,7 @@ An exploratory data analysis project examining anime trends using Python. This p
 
 ## Repository Contents
 - `Anime_Trends_Analysis_2024.ipynb` — Complete analysis and visualizations.
-- `anime-dataset-2024.csv` — Dataset used for the analysis.
+- `Top_Anime_data.csv` — Dataset used for the analysis.
 
 ## Conclusion
 The project explores patterns in anime data and demonstrates how Python visualization libraries can help uncover meaningful trends.
